@@ -1,0 +1,51 @@
+# --- Secrets / credentials (never commit) ---
+.kaggle/
+kaggle.json
+*.pem
+*.key
+.env
+
+# --- Internal instruction file (not part of the submission) ---
+CLAUDE.md
+
+# --- Large raw data (regenerable from the notebooks) ---
+data/raw/*
+data/images/*
+data/splits/*
+!data/**/.gitkeep
+
+# --- Stray model weights ---
+*.keras
+*.h5
+*.ckpt
+*.pt
+
+# --- Kaggle/working scratch dirs ---
+km*/
+out_m*/
+spisrcds/
+chk*/
+t_m*/
+
+# --- Python ---
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+env/
+venv/
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+
+# NOTE: artifacts/ (products.csv, reviews.csv, product_embeddings.npy,
+# m6_generated.png) IS tracked so the demo app runs out-of-the-box.
+
+# --- Build/scratch helper scripts & staging (auto-resurrected by OneDrive) ---
+kaggle/
+_*.sh
+_mk*.py
+_build*.py
+_gen*.py
+_patch*.py
